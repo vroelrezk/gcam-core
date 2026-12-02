@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenario>
+   <world>
+      <region name="USA">
+         <policy-portfolio-standard name="Dist_Ammonia_Share">
+            <market>USA</market>
+            <policyType>RES</policyType>
+            <constraint year="2030">1</constraint>
+            <constraint year="2035">1</constraint>
+            <constraint year="2040">1</constraint>
+            <constraint year="2045">1</constraint>
+            <constraint year="2050">1</constraint>
+         </policy-portfolio-standard>
+         <supplysector name="N fertilizer">
+            <subsector name="distributed">
+               <stub-technology name="distributed">
+                  <period year="2030">
+                     <res-secondary-output name="Dist_Ammonia_Share">
+                        <output-ratio>0.05</output-ratio>
+                     </res-secondary-output>
+                  </period>
+                  <period year="2035">
+                     <res-secondary-output name="Dist_Ammonia_Share">
+                        <output-ratio>0.15</output-ratio>
+                     </res-secondary-output>
+                  </period>
+                  <period year="2040">
+                     <res-secondary-output name="Dist_Ammonia_Share">
+                        <output-ratio>0.30</output-ratio>
+                     </res-secondary-output>
+                  </period>
+                  <period year="2045">
+                     <res-secondary-output name="Dist_Ammonia_Share">
+                        <output-ratio>0.35</output-ratio>
+                     </res-secondary-output>
+                  </period>
+                  <period year="2050">
+                     <res-secondary-output name="Dist_Ammonia_Share">
+                        <output-ratio>0.60</output-ratio>
+                     </res-secondary-output>
+                  </period>
+               </technology>
+            </subsector>
+         </supplysector>
+      </region>
+   </world>
+</scenario>
